@@ -1,0 +1,170 @@
+<!-- ══════════════════════════════════════════════
+     ClauseIQ — page-features.html
+     Extracted page template. Include in index.html.
+══════════════════════════════════════════════ -->
+
+<!-- ════════════════════════ PAGE: FEATURES ════════════════════════ -->
+<div class="page" id="page-features">
+  <div class="mkt-page">
+    <nav class="mkt-nav">
+      <div class="mkt-logo" onclick="go('landing')">Clause<em>IQ</em></div>
+      <div class="mkt-nav-links">
+        <button class="mkt-nav-link active" onclick="go('features')">Features</button>
+        <button class="mkt-nav-link" onclick="go('regulations')">Regulations</button>
+        <button class="mkt-nav-link" onclick="go('pricing')">Pricing</button>
+        <button class="mkt-nav-link" onclick="go('docs')">Docs</button>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn-ghost" onclick="go('auth')">Sign In</button>
+        <button class="btn-accent" style="padding:9px 20px;font-size:13px;" onclick="go('auth')">Start Free →</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="feat-hero">
+      <div>
+        <div class="mkt-eyebrow">Everything You Need</div>
+        <h1 class="mkt-h1">Compliance intelligence, built for speed.</h1>
+        <p class="mkt-lead">ClauseIQ combines AI clause extraction, multi-regulation cross-referencing, and real-time risk scoring into a single agent — so your team ships decisions, not spreadsheets.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button class="btn-accent" style="padding:13px 28px;" onclick="go('auth')">Start Free Audit →</button>
+          <button class="btn-ghost" onclick="go('docs')">Read the Docs</button>
+        </div>
+      </div>
+      <div class="feat-hero-visual">
+        <div class="feat-demo-card">
+          <div class="fdc-header">
+            <div class="fdc-dots"><div class="fdc-dot" style="background:#f87171;"></div><div class="fdc-dot" style="background:#fbbf24;"></div><div class="fdc-dot" style="background:#4ade80;"></div></div>
+            <span style="font-family:'DM Mono',monospace;font-size:11px;color:var(--muted);">Privacy_Policy_Draft_2026.pdf</span>
+          </div>
+          <div class="fdc-body">
+            <div class="fdc-row c"><span>Indefinite data retention — no legal basis</span><span class="rp rp-critical">CRITICAL</span></div>
+            <div class="fdc-row c"><span>Default opt-in to advertising partners</span><span class="rp rp-critical">CRITICAL</span></div>
+            <div class="fdc-row h"><span>Pre-ticked consent checkbox (CJEU invalid)</span><span class="rp rp-high">HIGH</span></div>
+            <div class="fdc-row h"><span>Cookies activated before consent</span><span class="rp rp-high">HIGH</span></div>
+            <div class="fdc-row m"><span>90-day portability window (GDPR: 1 month)</span><span class="rp rp-medium">MEDIUM</span></div>
+            <div class="fdc-row l"><span>AES-256 + TLS 1.3 · 72hr breach notice</span><span class="rp rp-low">COMPLIANT</span></div>
+          </div>
+          <div style="padding:14px 20px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
+            <span>10 clauses · 5 frameworks · <span style="color:#f87171;">7 violations</span></span>
+            <span style="color:#4ade80;">✓ Report ready</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="mkt-divider">
+
+    <!-- CORE FEATURES GRID -->
+    <div class="mkt-section">
+      <div class="mkt-eyebrow">Core Capabilities</div>
+      <h2 class="mkt-h2">Everything built into one agent.</h2>
+      <div class="feat-grid" style="margin-top:36px;">
+        <div class="feat-card" style="animation-delay:0.05s">
+          <div class="feat-card-icon">🧠</div>
+          <h3>AI Clause Extraction</h3>
+          <p>ClauseIQ reads your policy documents the way a trained compliance analyst would — identifying clause types, intent, and legal implications, not just keywords.</p>
+          <div class="feat-card-tag">NLP · Transformer-based · 85%+ accuracy</div>
+        </div>
+        <div class="feat-card" style="animation-delay:0.1s">
+          <div class="feat-card-icon">⚖️</div>
+          <h3>Multi-Regulation Matching</h3>
+          <p>Cross-reference extracted clauses against GDPR, CCPA, HIPAA, ISO 27001, SOC 2, PECR, PDPA, PCI-DSS and more — simultaneously, in seconds.</p>
+          <div class="feat-card-tag">8+ Frameworks · Always current</div>
+        </div>
+        <div class="feat-card" style="animation-delay:0.15s">
+          <div class="feat-card-icon">🎯</div>
+          <h3>Risk Scoring Engine</h3>
+          <p>Every clause receives a risk score — Critical, High, Medium, Low — with full AI reasoning, specific article references, and actionable remediation steps.</p>
+          <div class="feat-card-tag">4-level scoring · Article-level precision</div>
+        </div>
+        <div class="feat-card" style="animation-delay:0.2s">
+          <div class="feat-card-icon">📊</div>
+          <h3>Violations Dashboard</h3>
+          <p>A compliance war-room for your team. Filter by severity, regulation, or type. Approve, escalate, or comment on each finding. Full team collaboration built in.</p>
+          <div class="feat-card-tag">Real-time · Team workflows · Audit trail</div>
+        </div>
+        <div class="feat-card" style="animation-delay:0.25s">
+          <div class="feat-card-icon">📋</div>
+          <h3>Automated Reporting</h3>
+          <p>Export a full, professional compliance report in one click — complete with clause excerpts, regulation references, risk scores, and remediation steps. Ready to share with counsel.</p>
+          <div class="feat-card-tag">PDF export · Board-ready · Shareable link</div>
+        </div>
+        <div class="feat-card" style="animation-delay:0.3s">
+          <div class="feat-card-icon">🔄</div>
+          <h3>Continuous Monitoring</h3>
+          <p>Set it and forget it. ClauseIQ re-checks your policies automatically as regulations update — weekly, monthly, or on a schedule you choose. Never fall behind again.</p>
+          <div class="feat-card-tag">Scheduled re-scans · Change detection</div>
+        </div>
+      </div>
+    </div>
+    <hr class="mkt-divider">
+
+    <!-- HOW IT WORKS -->
+    <div class="mkt-section">
+      <div class="mkt-eyebrow">How It Works</div>
+      <h2 class="mkt-h2">From upload to report in 5 steps.</h2>
+      <div class="how-grid" style="margin-top:36px;">
+        <div class="how-step">
+          <div class="how-num">01</div>
+          <h4>Upload Your Policy</h4>
+          <p>Drop a PDF, DOCX, or TXT. ClauseIQ accepts any plain-language or legal document.</p>
+          <div class="how-arrow">›</div>
+        </div>
+        <div class="how-step">
+          <div class="how-num">02</div>
+          <h4>AI Extracts Clauses</h4>
+          <p>The engine segments, classifies, and maps each clause to a type — retention, consent, transfer, rights, and more.</p>
+          <div class="how-arrow">›</div>
+        </div>
+        <div class="how-step">
+          <div class="how-num">03</div>
+          <h4>Reg Matching Runs</h4>
+          <p>Each clause is cross-referenced against your selected frameworks. Specific articles are cited, not just framework names.</p>
+          <div class="how-arrow">›</div>
+        </div>
+        <div class="how-step">
+          <div class="how-num">04</div>
+          <h4>Review & Act</h4>
+          <p>View violations ranked by risk. Approve, escalate, or flag. Export the full audit report as PDF.</p>
+        </div>
+      </div>
+    </div>
+    <hr class="mkt-divider">
+
+    <!-- INTEGRATIONS -->
+    <div class="mkt-section">
+      <div class="mkt-eyebrow">Integrations</div>
+      <h2 class="mkt-h2">Works where your team works.</h2>
+      <div class="integration-strip" style="margin-top:28px;">
+        <div class="int-pill"><div class="int-pill-icon">📁</div>Google Drive</div>
+        <div class="int-pill"><div class="int-pill-icon">📦</div>Dropbox</div>
+        <div class="int-pill"><div class="int-pill-icon">🔗</div>SharePoint</div>
+        <div class="int-pill"><div class="int-pill-icon">💬</div>Slack Alerts</div>
+        <div class="int-pill"><div class="int-pill-icon">📧</div>Email Reports</div>
+        <div class="int-pill"><div class="int-pill-icon">🔌</div>REST API</div>
+        <div class="int-pill"><div class="int-pill-icon">🪝</div>Webhooks</div>
+        <div class="int-pill"><div class="int-pill-icon">🔐</div>SAML / SSO</div>
+      </div>
+    </div>
+
+    <!-- CTA BAND -->
+    <div class="mkt-cta-band">
+      <div class="mkt-eyebrow" style="text-align:center;">Ready?</div>
+      <h2 class="mkt-h2" style="text-align:center;margin:0 auto 14px;max-width:500px;">Start your first free audit today.</h2>
+      <p style="text-align:center;color:var(--muted);margin-bottom:28px;font-size:14px;">No credit card required. First policy audit on us.</p>
+      <div style="display:flex;justify-content:center;gap:12px;">
+        <button class="btn-accent" style="padding:13px 32px;font-size:15px;" onclick="go('auth')">Start Free Audit →</button>
+        <button class="btn-ghost" onclick="go('pricing')">See Pricing</button>
+      </div>
+    </div>
+    <div class="mkt-footer">
+      <div class="mkt-footer-logo">Clause<em>IQ</em></div>
+      <div class="mkt-footer-links">
+        <a onclick="go('features')">Features</a><a onclick="go('regulations')">Regulations</a>
+        <a onclick="go('pricing')">Pricing</a><a onclick="go('docs')">Docs</a>
+        <a onclick="go('landing')">Home</a>
+      </div>
+      <div style="font-size:12px;color:rgba(255,255,255,0.2);">© 2026 ClauseIQ. All rights reserved.</div>
+    </div>
+  </div>
+</div>

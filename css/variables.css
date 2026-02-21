@@ -1,0 +1,33 @@
+/* ══════════════════════════════════════════════
+   ClauseIQ — variables.css
+   Global Variables & Reset
+══════════════════════════════════════════════ */
+
+GLOBAL RESET & VARIABLES
+═══════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink:         #07101e;
+  --ink2:        #0c1827;
+  --ink3:        #111e30;
+  --surface:     rgba(255,255,255,0.03);
+  --surface2:    rgba(255,255,255,0.055);
+  --border:      rgba(255,255,255,0.07);
+  --border2:     rgba(255,255,255,0.13);
+  --accent:      #c84b2f;
+  --accent-dim:  rgba(200,75,47,0.11);
+  --accent-glow: rgba(200,75,47,0.26);
+  --green:       #16a34a;
+  --green-dim:   rgba(22,163,74,0.12);
+  --green-glow:  rgba(22,163,74,0.28);
+  --yellow:      #d97706;
+  --yellow-dim:  rgba(217,119,6,0.12);
+  --yellow-glow: rgba(217,119,6,0.28);
+  --red:         #dc2626;
+  --red-dim:     rgba(220,38,38,0.12);
+  --red-glow:    rgba(220,38,38,0.28);
+  --blue:        #2563eb;
+  --blue-dim:    rgba(37,99,235,0.12);
+  --muted:       rgba(255,255,255,0.35);
+}
+html, body { height: 100%; overflow: hidden; background: var(--ink); color: white; font-family: 'DM Sans', sans-serif; }

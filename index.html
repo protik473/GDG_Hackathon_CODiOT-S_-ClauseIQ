@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClauseIQ — Data Policy Compliance Agent</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+
+  <!--
+  ══════════════════════════════════════════════
+  CSS — Load main.css (imports all modules)
+  OR load individual CSS files in order below.
+  ══════════════════════════════════════════════
+  -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/router.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/upload.css">
+  <link rel="stylesheet" href="css/extract.css">
+  <link rel="stylesheet" href="css/runcheck.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/database.css">
+  <link rel="stylesheet" href="css/marketing.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/regulations.css">
+  <link rel="stylesheet" href="css/pricing.css">
+  <link rel="stylesheet" href="css/docs.css">
+  <link rel="stylesheet" href="css/datasources.css">
+</head>
+<body>
+
+  <!-- ═══════════════════ PAGE TEMPLATES ═══════════════════ -->
+  <!-- Each page is a standalone HTML fragment in /pages/    -->
+
+  <!-- PAGE 0: Landing -->
+  <!-- #include pages/page-landing.html -->
+
+  <!-- PAGE 1: Auth (Login / Register) -->
+  <!-- #include pages/page-auth.html -->
+
+  <!-- PAGE 2: Upload -->
+  <!-- #include pages/page-upload.html -->
+
+  <!-- PAGE 3: Extract & Review -->
+  <!-- #include pages/page-extract.html -->
+
+  <!-- PAGE 4: Run Check -->
+  <!-- #include pages/page-runcheck.html -->
+
+  <!-- PAGE 5: Dashboard -->
+  <!-- #include pages/page-dashboard.html -->
+
+  <!-- Marketing: Features -->
+  <!-- #include pages/page-features.html -->
+
+  <!-- Marketing: Regulations -->
+  <!-- #include pages/page-regulations.html -->
+
+  <!-- Marketing: Pricing -->
+  <!-- #include pages/page-pricing.html -->
+
+  <!-- Marketing: Docs -->
+  <!-- #include pages/page-docs.html -->
+
+  <!-- Data Sources -->
+  <!-- #include pages/page-datasources.html -->
+
+  <!--
+  ══════════════════════════════════════════════
+  NOTE: This project uses a single-page router.
+  In production, inline all page HTML here
+  (or use a server-side include / build tool).
+  See clauseiq-complete-with-db.html for the
+  fully-assembled, self-contained version.
+  ══════════════════════════════════════════════
+  -->
+
+  <!-- DB Status Bar -->
+  <div class="db-status-bar" id="db-status-bar">
+    <div class="db-status-left">
+      <div class="db-dot idle" id="db-dot"></div>
+      <span id="db-status-text">Connecting…</span>
+    </div>
+    <div class="db-status-right">
+      <span id="db-last-saved"></span>
+      <span>ClauseIQ · Persistent Storage</span>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <!--
+  ══════════════════════════════════════════════
+  JAVASCRIPT — Load in this exact order
+  ══════════════════════════════════════════════
+  -->
+  <script src="js/toast.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/upload.js"></script>
+  <script src="js/extract.js"></script>
+  <script src="js/runcheck.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/regulations.js"></script>
+  <script src="js/pricing.js"></script>
+  <script src="js/docs.js"></script>
+  <script src="js/database.js"></script>
+  <script src="js/datasources.js"></script>
+
+</body>
+</html>

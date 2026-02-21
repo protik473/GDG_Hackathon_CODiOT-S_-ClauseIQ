@@ -1,0 +1,63 @@
+<!-- ══════════════════════════════════════════════
+     ClauseIQ — page-runcheck.html
+     Extracted page template. Include in index.html.
+══════════════════════════════════════════════ -->
+
+<!-- ════════════════════════════ PAGE 4: RUN CHECK ════════════════════════════ -->
+<div class="page" id="page-runcheck">
+  <div class="topnav">
+    <div class="nav-logo" onclick="go('landing')">Clause<em>IQ</em></div>
+    <div class="nav-steps" id="steps-runcheck"></div>
+    <div class="nav-right"><div class="avatar">SC</div></div>
+  </div>
+  <div class="rc-layout">
+    <div class="rc-center">
+      <div><div class="mono-label" style="color:var(--accent);margin-bottom:8px;">Step 4 of 5</div><div style="font-family:'DM Serif Display',serif;font-size:28px;letter-spacing:-0.5px;margin-bottom:5px;">Running Compliance Check</div><div style="font-size:13px;color:var(--muted);">ClauseIQ is cross-referencing extracted clauses against selected regulations. Live issues surfacing below.</div></div>
+      <div class="phase-stepper">
+        <div class="phase done" id="ph0"><div class="phase-num">✓</div><div><div class="phase-name">Extraction</div><div class="phase-desc">Complete</div></div></div>
+        <div class="phase done" id="ph1"><div class="phase-num">✓</div><div><div class="phase-name">Parsing</div><div class="phase-desc">Complete</div></div></div>
+        <div class="phase active" id="ph2"><div class="phase-num">3</div><div><div class="phase-name">Reg Matching</div><div class="phase-desc" id="ph2d">Running…</div></div></div>
+        <div class="phase pending" id="ph3"><div class="phase-num">4</div><div><div class="phase-name">Risk Scoring</div><div class="phase-desc">Pending</div></div></div>
+        <div class="phase pending" id="ph4"><div class="phase-num">5</div><div><div class="phase-name">Report Gen</div><div class="phase-desc">Pending</div></div></div>
+      </div>
+      <div class="progress-card">
+        <div class="pc-header"><div><div class="pc-title">Overall Check Progress</div><div class="pc-sub" id="rc-sub">Analysing 10 clauses across 3 regulations…</div></div><div><div class="overall-pct" id="rc-pct">0%</div><div class="overall-label">COMPLETE</div></div></div>
+        <div class="master-bar-wrap"><div class="master-bar-track"><div class="master-bar-fill" id="rc-bar" style="width:0%"></div></div><div class="master-bar-labels"><span>Started <span id="rc-start">—</span></span><span id="rc-eta">Calculating…</span></div></div>
+        <div class="reg-checks">
+          <div class="mono-label" style="margin-bottom:4px;">Regulation-by-Regulation</div>
+          <div class="reg-row running" id="rr-gdpr"><div class="reg-flag">🇪🇺</div><div><div class="reg-name-text">GDPR</div><div class="reg-articles-text">Arts. 5,6,7,12,14,17,20,32,37,46</div></div><div><div class="reg-prog-bar"><div class="reg-prog-fill" id="rpf-gdpr" style="width:0%"></div></div><div class="reg-prog-pct" id="rpp-gdpr">0%</div></div><div class="reg-status-col"><span class="reg-status rs-running" id="rst-gdpr">RUNNING</span></div></div>
+          <div class="reg-row pending" id="rr-ccpa"><div class="reg-flag">🇺🇸</div><div><div class="reg-name-text">CCPA / CPRA</div><div class="reg-articles-text">Secs. 1798.100–1798.199</div></div><div><div class="reg-prog-bar"><div class="reg-prog-fill" id="rpf-ccpa" style="width:0%"></div></div><div class="reg-prog-pct" id="rpp-ccpa">—</div></div><div class="reg-status-col"><span class="reg-status rs-pending" id="rst-ccpa">QUEUED</span></div></div>
+          <div class="reg-row pending" id="rr-iso"><div class="reg-flag">🔒</div><div><div class="reg-name-text">ISO 27001</div><div class="reg-articles-text">Annex A Controls A.5–A.18</div></div><div><div class="reg-prog-bar"><div class="reg-prog-fill" id="rpf-iso" style="width:0%"></div></div><div class="reg-prog-pct" id="rpp-iso">—</div></div><div class="reg-status-col"><span class="reg-status rs-pending" id="rst-iso">QUEUED</span></div></div>
+        </div>
+      </div>
+      <div class="issue-feed">
+        <div class="feed-header"><div class="feed-title">Live Issue Feed</div><div class="feed-live"><div class="pulse-dot"></div> LIVE</div></div>
+        <div class="feed-body" id="rc-feed"></div>
+      </div>
+    </div>
+    <div class="rc-sidebar">
+      <div class="rc-sidebar-section"><div class="mono-label" style="margin-bottom:12px;">Elapsed Time</div><div class="elapsed-display" id="rc-elapsed">00:00</div><div class="elapsed-label">mm:ss</div></div>
+      <div class="rc-sidebar-section"><div class="mono-label" style="margin-bottom:12px;">Issues Found So Far</div>
+        <div class="counter-grid">
+          <div class="counter-card"><div class="counter-num c-critical" id="cc-critical">0</div><div class="counter-label">Critical</div></div>
+          <div class="counter-card"><div class="counter-num c-high" id="cc-high">0</div><div class="counter-label">High</div></div>
+          <div class="counter-card"><div class="counter-num c-medium" id="cc-medium">0</div><div class="counter-label">Medium</div></div>
+          <div class="counter-card"><div class="counter-num c-low" id="cc-low">0</div><div class="counter-label">Low</div></div>
+        </div>
+      </div>
+      <div class="rc-sidebar-section">
+        <div class="mono-label" style="margin-bottom:12px;">Scan Details</div>
+        <div class="rc-meta-row"><span class="rc-meta-key">Document</span><span class="rc-meta-val">Privacy_Policy_2026</span></div>
+        <div class="rc-meta-row"><span class="rc-meta-key">Scan Type</span><span class="rc-meta-val">Full Policy Audit</span></div>
+        <div class="rc-meta-row"><span class="rc-meta-key">Clauses</span><span class="rc-meta-val">10 extracted</span></div>
+        <div class="rc-meta-row"><span class="rc-meta-key">Engine</span><span class="rc-meta-val green">ClauseIQ v2.4</span></div>
+        <div class="rc-meta-row"><span class="rc-meta-key">Status</span><span class="rc-meta-val green" id="rc-status">Running…</span></div>
+      </div>
+      <div class="rc-cta">
+        <button class="btn-accent" style="width:100%;padding:13px;opacity:0.4;cursor:not-allowed;" id="rc-cta-btn" disabled onclick="go('dashboard')"><span id="rc-cta-text">Analysing… please wait</span></button>
+        <button class="cancel-btn" id="rc-cancel" onclick="cancelRCScan()">Cancel Scan</button>
+        <div class="rc-cta-note">Est. remaining: <span id="rc-eta-side">~60s</span></div>
+      </div>
+    </div>
+  </div>
+</div>

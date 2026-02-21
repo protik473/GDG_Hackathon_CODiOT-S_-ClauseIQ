@@ -1,0 +1,67 @@
+<!-- ══════════════════════════════════════════════
+     ClauseIQ — page-docs.html
+     Extracted page template. Include in index.html.
+══════════════════════════════════════════════ -->
+
+<!-- ════════════════════════ PAGE: DOCS ════════════════════════ -->
+<div class="page" id="page-docs">
+  <nav class="mkt-nav" style="flex-shrink:0;">
+    <div class="mkt-logo" onclick="go('landing')">Clause<em>IQ</em></div>
+    <div class="mkt-nav-links">
+      <button class="mkt-nav-link" onclick="go('features')">Features</button>
+      <button class="mkt-nav-link" onclick="go('regulations')">Regulations</button>
+      <button class="mkt-nav-link" onclick="go('pricing')">Pricing</button>
+      <button class="mkt-nav-link active" onclick="go('docs')">Docs</button>
+    </div>
+    <div style="display:flex;gap:10px;">
+      <button class="btn-ghost" onclick="go('auth')">Sign In</button>
+      <button class="btn-accent" style="padding:9px 20px;font-size:13px;" onclick="go('auth')">Start Free →</button>
+    </div>
+  </nav>
+  <div class="docs-layout">
+    <!-- SIDEBAR -->
+    <div class="docs-sidebar">
+      <div class="docs-sidebar-section">
+        <div class="docs-sidebar-label">Getting Started</div>
+        <div class="docs-nav-item active" onclick="showDoc('intro',this)">Introduction</div>
+        <div class="docs-nav-item" onclick="showDoc('quickstart',this)">Quick Start <span class="docs-nav-badge">5 min</span></div>
+        <div class="docs-nav-item" onclick="showDoc('upload',this)">Uploading Documents</div>
+        <div class="docs-nav-item" onclick="showDoc('firstaudit',this)">Running Your First Audit</div>
+      </div>
+      <div class="docs-sidebar-section">
+        <div class="docs-sidebar-label">Core Concepts</div>
+        <div class="docs-nav-item" onclick="showDoc('clauses',this)">Clause Extraction</div>
+        <div class="docs-nav-item" onclick="showDoc('risk',this)">Risk Scoring</div>
+        <div class="docs-nav-item" onclick="showDoc('regs',this)">Regulation Matching</div>
+        <div class="docs-nav-item" onclick="showDoc('reports',this)">Generating Reports</div>
+      </div>
+      <div class="docs-sidebar-section">
+        <div class="docs-sidebar-label">API Reference</div>
+        <div class="docs-nav-item" onclick="showDoc('api-auth',this)">Authentication</div>
+        <div class="docs-nav-item" onclick="showDoc('api-audit',this)">POST /audit</div>
+        <div class="docs-nav-item" onclick="showDoc('api-results',this)">GET /results</div>
+        <div class="docs-nav-item" onclick="showDoc('api-webhooks',this)">Webhooks</div>
+      </div>
+      <div class="docs-sidebar-section">
+        <div class="docs-sidebar-label">Guides</div>
+        <div class="docs-nav-item" onclick="showDoc('guide-gdpr',this)">GDPR Audit Guide</div>
+        <div class="docs-nav-item" onclick="showDoc('guide-hipaa',this)">HIPAA Policy Guide</div>
+        <div class="docs-nav-item" onclick="showDoc('guide-team',this)">Team Collaboration</div>
+        <div class="docs-nav-item" onclick="showDoc('guide-monitor',this)">Continuous Monitoring</div>
+      </div>
+    </div>
+
+    <!-- CONTENT AREA -->
+    <div class="docs-content" id="docs-content-area">
+      <div class="docs-article" id="docs-article">
+        <!-- content injected by JS -->
+      </div>
+    </div>
+
+    <!-- TOC -->
+    <div class="docs-toc" id="docs-toc">
+      <div class="docs-toc-label">On this page</div>
+      <div id="toc-items"></div>
+    </div>
+  </div>
+</div>

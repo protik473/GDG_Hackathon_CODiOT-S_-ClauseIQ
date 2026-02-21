@@ -1,0 +1,49 @@
+/* ══════════════════════════════════════════════
+   ClauseIQ — marketing.css
+   Shared Marketing Styles
+══════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════
+   SHARED MARKETING PAGE STYLES
+═══════════════════════════════════════════ */
+.mkt-page { overflow-y: auto; flex: 1; }
+.mkt-nav {
+  position: sticky; top: 0; z-index: 30;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 52px; height: 64px; flex-shrink: 0;
+  background: rgba(7,16,30,0.97); border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(14px);
+}
+.mkt-logo { font-family:'DM Serif Display',serif; font-size:22px; letter-spacing:-0.5px; cursor:pointer; }
+.mkt-logo em { color:var(--accent); font-style:normal; }
+.mkt-nav-links { display:flex; gap:4px; align-items:center; }
+.mkt-nav-link {
+  padding:7px 14px; font-size:13px; color:var(--muted); cursor:pointer;
+  border-radius:7px; transition:all 0.15s; background:transparent; border:none; font-family:'DM Sans',sans-serif;
+}
+.mkt-nav-link:hover { color:white; background:var(--surface2); }
+.mkt-nav-link.active { color:white; background:var(--surface2); }
+
+.mkt-section { padding: 80px 52px; max-width: 1100px; margin: 0 auto; }
+.mkt-section.narrow { max-width: 800px; }
+.mkt-eyebrow { font-family:'DM Mono',monospace; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--accent); margin-bottom:14px; }
+.mkt-h1 { font-family:'DM Serif Display',serif; font-size:clamp(36px,4.5vw,58px); letter-spacing:-1.5px; line-height:1.08; margin-bottom:18px; }
+.mkt-h2 { font-family:'DM Serif Display',serif; font-size:clamp(28px,3vw,42px); letter-spacing:-1px; line-height:1.12; margin-bottom:14px; }
+.mkt-h3 { font-family:'DM Serif Display',serif; font-size:22px; letter-spacing:-0.3px; margin-bottom:8px; }
+.mkt-lead { font-size:17px; color:rgba(255,255,255,0.5); line-height:1.75; max-width:580px; font-weight:300; margin-bottom:36px; }
+.mkt-divider { border:none; border-top:1px solid var(--border); margin:0; }
+.mkt-footer {
+  padding:40px 52px; border-top:1px solid var(--border);
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;
+  background:var(--ink2); font-size:13px; color:var(--muted);
+}
+.mkt-footer-logo { font-family:'DM Serif Display',serif; font-size:18px; }
+.mkt-footer-logo em { color:var(--accent); font-style:normal; }
+.mkt-footer-links { display:flex; gap:20px; }
+.mkt-footer-links a { color:var(--muted); text-decoration:none; font-size:12px; cursor:pointer; transition:color 0.15s; }
+.mkt-footer-links a:hover { color:white; }
+.mkt-cta-band {
+  background: linear-gradient(135deg, rgba(200,75,47,0.12), rgba(26,58,92,0.2));
+  border-top: 1px solid rgba(200,75,47,0.2); border-bottom: 1px solid rgba(200,75,47,0.2);
+  padding: 64px 52px; text-align:center;
+}

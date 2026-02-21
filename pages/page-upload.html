@@ -1,0 +1,73 @@
+<!-- ══════════════════════════════════════════════
+     ClauseIQ — page-upload.html
+     Extracted page template. Include in index.html.
+══════════════════════════════════════════════ -->
+
+<!-- ════════════════════════════ PAGE 2: UPLOAD ════════════════════════════ -->
+<div class="page" id="page-upload">
+  <div class="topnav">
+    <div class="nav-logo" onclick="go('landing')">Clause<em>IQ</em></div>
+    <div class="nav-steps" id="steps-upload"></div>
+    <div class="nav-right"><div class="avatar">SC</div></div>
+  </div>
+  <div class="upload-layout">
+    <div class="upload-center">
+      <div><div class="mono-label" style="color:var(--accent);margin-bottom:8px;">Step 2 of 5</div><div style="font-family:'DM Serif Display',serif;font-size:28px;letter-spacing:-0.5px;margin-bottom:5px;">Upload Policy Documents</div><div style="font-size:13px;color:var(--muted);">Drag & drop your data policy files. ClauseIQ will extract, analyse, and flag issues automatically.</div></div>
+      <div class="dropzone" id="dropzone" ondragover="onDragOver(event)" ondragleave="onDragLeave(event)" ondrop="onDrop(event)" onclick="document.getElementById('file-input').click()">
+        <div class="dz-icon">📄</div>
+        <h3 class="dz-h3">Drop your policy files here</h3>
+        <p class="dz-p">Drag and drop PDF, DOCX, or TXT files — or click to browse.</p>
+        <div class="dz-formats"><span class="fmt-tag">PDF</span><span class="fmt-tag">DOCX</span><span class="fmt-tag">TXT</span><span class="fmt-tag">Max 25MB</span></div>
+        <button class="btn-accent" style="padding:9px 22px;font-size:13px;" onclick="event.stopPropagation();document.getElementById('file-input').click()">Browse Files</button>
+      </div>
+      <input type="file" id="file-input" multiple accept=".pdf,.docx,.doc,.txt" onchange="handleFiles(this.files)">
+      <div class="file-list" id="file-list" style="display:none;">
+        <div class="fl-header"><div class="fl-title">Queued Files</div><button class="fl-clear" onclick="clearAllFiles()">Clear all</button></div>
+        <div id="file-items"></div>
+      </div>
+      <div>
+        <div class="options-title">Compliance Scope</div>
+        <div class="options-grid">
+          <div class="option-card selected" onclick="toggleOption(this,'Full Policy Audit')"><div class="oc-check">✓</div><div class="oc-text"><h4>Full Policy Audit</h4><p>Deep clause-by-clause analysis across all regulations.</p></div></div>
+          <div class="option-card" onclick="toggleOption(this,'Quick Risk Scan')"><div class="oc-check"></div><div class="oc-text"><h4>Quick Risk Scan</h4><p>Fast surface-level check. Critical violations in 60s.</p></div></div>
+          <div class="option-card" onclick="toggleOption(this,'Gap Analysis')"><div class="oc-check"></div><div class="oc-text"><h4>Gap Analysis</h4><p>Identify missing required clauses.</p></div></div>
+          <div class="option-card" onclick="toggleOption(this,'Vendor Review')"><div class="oc-check"></div><div class="oc-text"><h4>Vendor Policy Review</h4><p>Compare vendor agreements against internal standards.</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="options-title">Regulations to Check Against</div>
+        <div class="reg-tags">
+          <span class="reg-tag selected" onclick="toggleReg(this)">GDPR</span>
+          <span class="reg-tag selected" onclick="toggleReg(this)">CCPA</span>
+          <span class="reg-tag" onclick="toggleReg(this)">HIPAA</span>
+          <span class="reg-tag" onclick="toggleReg(this)">ISO 27001</span>
+          <span class="reg-tag" onclick="toggleReg(this)">SOC 2</span>
+          <span class="reg-tag" onclick="toggleReg(this)">PDPA</span>
+          <span class="reg-tag" onclick="toggleReg(this)">PCI-DSS</span>
+          <span class="reg-tag" onclick="toggleReg(this)">DPDP Act</span>
+        </div>
+      </div>
+    </div>
+    <div class="upload-sidebar">
+      <div class="usb-section">
+        <div class="mono-label" style="margin-bottom:14px;">Upload Summary</div>
+        <div class="summary-row"><span class="sr-key">Files queued</span><span class="sr-val accent" id="sum-files">0</span></div>
+        <div class="summary-row"><span class="sr-key">Total size</span><span class="sr-val" id="sum-size">—</span></div>
+        <div class="summary-row"><span class="sr-key">Scan type</span><span class="sr-val" id="sum-scan">Full Audit</span></div>
+        <div class="summary-row"><span class="sr-key">Regulations</span><span class="sr-val accent" id="sum-regs">GDPR, CCPA</span></div>
+        <div class="summary-row"><span class="sr-key">Est. time</span><span class="sr-val green" id="sum-time">~2 min</span></div>
+      </div>
+      <div class="usb-section">
+        <div class="ai-badge"><div class="pulse-dot"></div> AI ANALYSIS PREVIEW</div>
+        <div class="ai-item"><div class="ai-item-icon">🔍</div><div>ClauseIQ will extract <strong>clause types</strong> and map them to regulatory requirements.</div></div>
+        <div class="ai-item"><div class="ai-item-icon">⚡</div><div>Each clause is <strong>risk-scored</strong> Low → Critical with plain-English explanations.</div></div>
+        <div class="ai-item"><div class="ai-item-icon">📋</div><div>You'll receive a <strong>full audit report</strong> with remediation steps, exportable as PDF.</div></div>
+        <div class="ai-item"><div class="ai-item-icon">🛡️</div><div>All uploads are <strong>encrypted at rest</strong> and never used for model training.</div></div>
+      </div>
+      <div class="upload-submit">
+        <button class="btn-accent" style="width:100%;padding:13px;" id="upload-submit-btn" disabled onclick="go('extract')">Run Compliance Check →</button>
+        <div style="text-align:center;margin-top:8px;font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,0.2);">Files are encrypted · Never used for training</div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,24 @@
+/* ══════════════════════════════════════════════
+   ClauseIQ — database.css
+   Database Status Bar
+══════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════
+   DATABASE STATUS BAR
+═══════════════════════════════════════════ */
+.db-status-bar {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 9000;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 6px 20px; height: 30px;
+  background: rgba(7,16,30,0.97); border-top: 1px solid rgba(255,255,255,0.07);
+  font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.5px;
+  backdrop-filter: blur(10px);
+}
+.db-dot { width:7px;height:7px;border-radius:50%;flex-shrink:0;transition:background 0.3s; }
+.db-dot.idle    { background: rgba(255,255,255,0.2); }
+.db-dot.ok      { background: #16a34a; box-shadow: 0 0 5px rgba(22,163,74,0.5); }
+.db-dot.saving  { background: #d97706; animation: pulse 0.8s infinite; }
+.db-dot.error   { background: #dc2626; }
+.db-status-left  { display:flex;align-items:center;gap:8px;color:rgba(255,255,255,0.35); }
+.db-status-left span { color:rgba(255,255,255,0.6); }
+.db-status-right { display:flex;align-items:center;gap:14px;color:rgba(255,255,255,0.25); }

@@ -1,0 +1,11 @@
+/* ══════════════════════════════════════════════
+   ClauseIQ — router.css
+   Router / Page System
+══════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════
+   ROUTER / PAGE SYSTEM
+═══════════════════════════════════════════ */
+.page { display: none; flex-direction: column; height: 100vh; overflow: hidden; padding-bottom: 30px; }
+.page.active { display: flex; animation: pageIn 0.35s ease both; }
+@keyframes pageIn { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }

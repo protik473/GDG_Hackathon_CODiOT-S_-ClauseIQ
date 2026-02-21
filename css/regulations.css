@@ -1,0 +1,51 @@
+/* ══════════════════════════════════════════════
+   ClauseIQ — regulations.css
+   Page — Regulations
+══════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════
+   PAGE — REGULATIONS
+═══════════════════════════════════════════ */
+#page-regulations {}
+.reg-page-hero { padding:100px 52px 60px; max-width:1100px; margin:0 auto; }
+.reg-filter-bar { display:flex; gap:8px; flex-wrap:wrap; margin-top:28px; }
+.reg-filter-pill {
+  padding:8px 16px; border-radius:20px; font-size:12px; font-family:'DM Mono',monospace;
+  letter-spacing:0.5px; border:1px solid var(--border); color:var(--muted); cursor:pointer;
+  transition:all 0.15s; background:transparent;
+}
+.reg-filter-pill:hover { border-color:var(--border2); color:white; }
+.reg-filter-pill.active { background:var(--accent-dim); border-color:var(--accent-glow); color:#e07a60; }
+
+.reg-page-grid { padding:0 52px 80px; max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+.reg-big-card {
+  background:var(--ink2); border:1px solid var(--border); border-radius:14px; overflow:hidden;
+  transition:border-color 0.2s; animation:fadeUp 0.5s ease both;
+}
+.reg-big-card:hover { border-color:var(--border2); }
+.rbc-header { padding:22px 24px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:14px; }
+.rbc-flag { font-size:36px; }
+.rbc-info { flex:1; }
+.rbc-name { font-family:'DM Serif Display',serif; font-size:20px; letter-spacing:-0.3px; }
+.rbc-full { font-family:'DM Mono',monospace; font-size:10px; color:var(--muted); margin-top:2px; }
+.rbc-status { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:0.5px; padding:4px 9px; border-radius:5px; }
+.rbs-live { background:var(--green-dim); border:1px solid var(--green-glow); color:#4ade80; }
+.rbs-partial { background:var(--yellow-dim); border:1px solid var(--yellow-glow); color:#fbbf24; }
+.rbc-body { padding:18px 24px; font-size:13px; color:rgba(255,255,255,0.45); line-height:1.7; }
+.rbc-articles { padding:0 24px 16px; display:flex; flex-direction:column; gap:6px; }
+.rbc-article { display:flex; align-items:center; justify-content:space-between; padding:8px 11px; border-radius:7px; border:1px solid var(--border); background:var(--surface); font-size:12px; }
+.rba-name { color:rgba(255,255,255,0.6); }
+.rba-tag  { font-family:'DM Mono',monospace; font-size:10px; padding:2px 7px; border-radius:4px; }
+.rba-covered   { background:var(--green-dim); color:#4ade80; border:1px solid rgba(22,163,74,0.25); }
+.rba-partial   { background:var(--yellow-dim); color:#fbbf24; border:1px solid rgba(217,119,6,0.25); }
+.rbc-footer { padding:14px 24px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
+.rbc-coverage { font-family:'DM Mono',monospace; font-size:11px; color:var(--muted); }
+.rbc-coverage strong { color:#4ade80; }
+
+.reg-map-section { padding:0 52px 80px; max-width:1100px; margin:0 auto; }
+.reg-world-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:24px; }
+.reg-region-card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px; }
+.rrc-region { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.rrc-item { display:flex; align-items:center; gap:8px; padding:5px 0; font-size:12px; border-bottom:1px solid rgba(255,255,255,0.04); }
+.rrc-item:last-child { border-bottom:none; }
+.rrc-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }

@@ -1,0 +1,186 @@
+<!-- ══════════════════════════════════════════════
+     ClauseIQ — page-datasources.html
+     Extracted page template. Include in index.html.
+══════════════════════════════════════════════ -->
+
+<!-- ════════════════════════ PAGE: DATA SOURCES ════════════════════════ -->
+<div class="page" id="page-datasources">
+  <div class="topnav">
+    <div class="nav-logo" onclick="go('landing')">Clause<em>IQ</em></div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span style="font-family:'DM Mono',monospace;font-size:10px;padding:4px 10px;border-radius:5px;background:rgba(37,99,235,0.12);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);">DATA SOURCES</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <button class="btn-ghost" style="padding:7px 12px;font-size:12px;" onclick="go('dashboard')">← Back to Dashboard</button>
+      <div class="avatar">SC</div>
+    </div>
+  </div>
+  <div class="ds-layout">
+    <div class="ds-main">
+      <div class="ds-hero">
+        <h2>Recommended Datasets & Policy Sources</h2>
+        <p>Connect real-world transaction data and reference policy documents to validate ClauseIQ's compliance detection. All datasets are synthetic or open-licensed — safe for hackathons and demos.</p>
+      </div>
+
+      <!-- PRIMARY -->
+      <div>
+        <div class="ds-section-title">⭐ Primary Recommendation</div>
+        <div class="ds-card primary ds-primary" style="animation-delay:0.05s">
+          <div class="ds-card-header">
+            <div class="ds-card-badge ds-badge-primary">Primary DB</div>
+            <div class="ds-card-info">
+              <div class="ds-card-title">IBM Transactions for Anti-Money Laundering (AML)</div>
+              <div class="ds-card-sub">License: CDLA-Sharing-1.0 · Published by IBM Research · Kaggle</div>
+            </div>
+            <div id="ds-ibm-status" class="ds-connected-badge dsb-pending" style="min-width:130px;">⬜ Not connected</div>
+          </div>
+          <div class="ds-card-body">
+            <div class="ds-card-desc">Synthetic financial transaction data with explicit money-laundering labels — pre-tagged as compliant or violating, providing ground truth for the compliance agent. Generated via multi-agent simulation with an IBM Research paper backing its realism.</div>
+            <div class="ds-bullets">
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Multiple transaction types: bank transfers, credit card, checks, purchases — with amounts, timestamps, and account relationships.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Write PDF policies like "Flag single transactions &gt; $10,000" and validate detection accuracy automatically.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Entirely synthetic — zero PII concerns, no privacy issues. Safe for demos and production testing.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Pairs naturally with the US Bank Secrecy Act / AML regulations (public government documents).</div></div>
+            </div>
+          </div>
+          <div class="ds-card-footer">
+            <div class="ds-meta-chips">
+              <span class="ds-chip">Synthetic</span>
+              <span class="ds-chip">AML</span>
+              <span class="ds-chip">Financial</span>
+              <span class="ds-chip">CDLA-1.0</span>
+              <span class="ds-chip">IBM Research</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <a class="ds-link-btn" href="https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml" target="_blank">🔗 View on Kaggle</a>
+              <button class="ds-link-btn primary-btn" onclick="dsConnect('ibm')">⚡ Connect Dataset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECONDARY -->
+      <div>
+        <div class="ds-section-title">Secondary Recommendation</div>
+        <div class="ds-card ds-secondary" style="animation-delay:0.1s">
+          <div class="ds-card-header">
+            <div class="ds-card-badge ds-badge-secondary">Secondary DB</div>
+            <div class="ds-card-info">
+              <div class="ds-card-title">Synthetic Financial Datasets for Fraud Detection (PaySim)</div>
+              <div class="ds-card-sub">License: CC BY-SA 4.0 · 6.3M transactions · Kaggle</div>
+            </div>
+            <div id="ds-paysim-status" class="ds-connected-badge dsb-pending" style="min-width:130px;">⬜ Not connected</div>
+          </div>
+          <div class="ds-card-body">
+            <div class="ds-card-desc">6.3 million synthetic transactions based on real mobile money logs from an African country. Contains <code style="background:rgba(255,255,255,0.07);padding:1px 5px;border-radius:3px;font-size:11px;">isFraud</code> and <code style="background:rgba(255,255,255,0.07);padding:1px 5px;border-radius:3px;font-size:11px;">isFlaggedFraud</code> columns — pre-labeled violations ready for compliance rule-testing.</div>
+            <div class="ds-bullets ds-secondary">
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Transaction types: CASH_IN, CASH_OUT, DEBIT, PAYMENT, TRANSFER — with amounts and balances.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Easy to write compliance rules against: "flag transfers where origin balance drops below zero."</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>CC BY-SA 4.0 — permissive for hackathon and commercial use with attribution.</div></div>
+            </div>
+          </div>
+          <div class="ds-card-footer">
+            <div class="ds-meta-chips">
+              <span class="ds-chip">6.3M rows</span>
+              <span class="ds-chip">Fraud Detection</span>
+              <span class="ds-chip">Mobile Money</span>
+              <span class="ds-chip">CC BY-SA 4.0</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <a class="ds-link-btn" href="https://www.kaggle.com/datasets/ealaxi/paysim1" target="_blank">🔗 View on Kaggle</a>
+              <button class="ds-link-btn" onclick="dsConnect('paysim')">⚡ Connect Dataset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TERTIARY -->
+      <div>
+        <div class="ds-section-title">Tertiary Recommendation</div>
+        <div class="ds-card ds-tertiary" style="animation-delay:0.15s">
+          <div class="ds-card-header">
+            <div class="ds-card-badge ds-badge-tertiary">Alt. DB</div>
+            <div class="ds-card-info">
+              <div class="ds-card-title">Employee Policy Compliance Dataset</div>
+              <div class="ds-card-sub">License: Check Kaggle page · HR / Attendance focus · Kaggle</div>
+            </div>
+            <div id="ds-emp-status" class="ds-connected-badge dsb-pending" style="min-width:130px;">⬜ Not connected</div>
+          </div>
+          <div class="ds-card-body">
+            <div class="ds-card-desc">Directly models HR/employee policy compliance: attendance violations, leave policy breaches, training completion status. Smaller and simpler — ideal for quick demos showing an HR compliance use case.</div>
+            <div class="ds-bullets ds-tertiary">
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Attendance violations, leave policy breaches, mandatory training completion status.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div>Excellent for non-financial compliance demos — shows versatility of the ClauseIQ engine.</div></div>
+            </div>
+          </div>
+          <div class="ds-card-footer">
+            <div class="ds-meta-chips">
+              <span class="ds-chip">HR</span>
+              <span class="ds-chip">Employee</span>
+              <span class="ds-chip">Attendance</span>
+              <span class="ds-chip">Simple</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <a class="ds-link-btn" href="https://www.kaggle.com/datasets/laraibnadeem2023/employee-policy-compliance-dataset" target="_blank">🔗 View on Kaggle</a>
+              <button class="ds-link-btn" onclick="dsConnect('emp')">⚡ Connect Dataset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- POLICY DOCUMENTS -->
+      <div>
+        <div class="ds-section-title">📄 Policy Documents & Reference Text</div>
+        <div class="ds-card" style="animation-delay:0.2s">
+          <div class="ds-card-body" style="padding-top:18px;">
+            <div class="ds-card-desc" style="margin-bottom:4px;">ClauseIQ ingests free-text PDF policy documents. Since policies are domain-specific, create your own 2–3 page PDFs tailored to your chosen dataset. Here are ready-to-use public sources:</div>
+            <div class="ds-bullets" style="margin-top:8px;">
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div><strong style="color:white;">GDPR Violations Dataset</strong> — <a href="https://www.kaggle.com/datasets/jessemostipak/gdpr-violations" target="_blank" style="color:#e07a60;text-decoration:none;">Kaggle (CC0)</a>. Real GDPR enforcement actions with article references — use referenced articles as your policy PDF source.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div><strong style="color:white;">Actual GDPR Full Text</strong> — <a href="https://gdpr-info.eu/" target="_blank" style="color:#e07a60;text-decoration:none;">gdpr-info.eu</a>. Full regulation is public law. Create PDFs from Art. 5 (data minimisation), Art. 17 (erasure), etc.</div></div>
+              <div class="ds-bullet"><div class="ds-bullet-dot"></div><div><strong style="color:white;">US Bank Secrecy Act / AML Regulations</strong> — Public government documents. Pairs perfectly with the IBM AML dataset above.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ds-sidebar">
+      <div>
+        <div class="mono-label" style="margin-bottom:12px;">Connected Datasets</div>
+        <div id="ds-connection-list">
+          <div style="font-size:12px;color:var(--muted);font-family:'DM Mono',monospace;">No datasets connected yet.</div>
+        </div>
+      </div>
+      <div class="ds-sidebar-card">
+        <div class="ds-sidebar-card-title">Why These Datasets?</div>
+        <div class="ds-tip"><div class="ds-tip-icon">🏷</div><div>All pre-labeled with compliance/violation flags — no manual annotation needed.</div></div>
+        <div class="ds-tip"><div class="ds-tip-icon">🔒</div><div>Entirely synthetic — no real PII, safe for demos, hackathons, and production testing.</div></div>
+        <div class="ds-tip"><div class="ds-tip-icon">📐</div><div>Structured with amounts, timestamps, account IDs — easy to write ClauseIQ policy rules against.</div></div>
+        <div class="ds-tip"><div class="ds-tip-icon">⚖️</div><div>All open-licensed (CDLA or CC) — permissive for commercial and research use.</div></div>
+      </div>
+      <div class="ds-sidebar-card">
+        <div class="ds-sidebar-card-title">Policy Document Tips</div>
+        <div class="ds-tip"><div class="ds-tip-icon">📝</div><div>Create a 2–3 page PDF with plain-English rules like "Flag any transaction exceeding $10,000."</div></div>
+        <div class="ds-tip"><div class="ds-tip-icon">🧪</div><div>Use GDPR Article text directly — test if ClauseIQ can extract enforceable rules from legal language.</div></div>
+        <div class="ds-tip"><div class="ds-tip-icon">📊</div><div>The more specific your policy language, the higher ClauseIQ's detection accuracy.</div></div>
+      </div>
+      <div>
+        <button class="btn-accent" style="width:100%;padding:12px;" onclick="go('dashboard')">← Back to Dashboard</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DB STATUS BAR -->
+<div class="db-status-bar" id="db-status-bar">
+  <div class="db-status-left">
+    <div class="db-dot idle" id="db-dot"></div>
+    <span id="db-status-text">Connecting…</span>
+  </div>
+  <div class="db-status-right">
+    <span id="db-last-saved"></span>
+    <span>ClauseIQ · Persistent Storage</span>
+  </div>
+</div>
+
+<div id="toast"></div>

@@ -1,0 +1,168 @@
+<!-- ══════════════════════════════════════════════
+     ClauseIQ — page-pricing.html
+     Extracted page template. Include in index.html.
+══════════════════════════════════════════════ -->
+
+<!-- ════════════════════════ PAGE: PRICING ════════════════════════ -->
+<div class="page" id="page-pricing">
+  <div class="mkt-page">
+    <nav class="mkt-nav">
+      <div class="mkt-logo" onclick="go('landing')">Clause<em>IQ</em></div>
+      <div class="mkt-nav-links">
+        <button class="mkt-nav-link" onclick="go('features')">Features</button>
+        <button class="mkt-nav-link" onclick="go('regulations')">Regulations</button>
+        <button class="mkt-nav-link active" onclick="go('pricing')">Pricing</button>
+        <button class="mkt-nav-link" onclick="go('docs')">Docs</button>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn-ghost" onclick="go('auth')">Sign In</button>
+        <button class="btn-accent" style="padding:9px 20px;font-size:13px;" onclick="go('auth')">Start Free →</button>
+      </div>
+    </nav>
+
+    <div class="pricing-hero">
+      <div class="mkt-eyebrow">Simple, Transparent Pricing</div>
+      <h1 class="mkt-h1">Pay for what you<br>actually use.</h1>
+      <p class="mkt-lead" style="margin:0 auto 28px;text-align:center;">No surprise overage fees. No per-seat games. Just straightforward compliance at every scale.</p>
+      <div class="pricing-toggle">
+        <span>Monthly</span>
+        <div class="ptoggle-sw" id="pricing-toggle" onclick="toggleBilling()"></div>
+        <span>Annual</span>
+        <span class="psave-badge">Save 30%</span>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- STARTER -->
+      <div class="pricing-card" style="animation-delay:0.05s;">
+        <div class="pc-plan">Starter</div>
+        <div style="font-family:'DM Serif Display',serif;font-size:17px;color:rgba(255,255,255,0.5);">For individuals & small teams</div>
+        <div class="pc-price">
+          <div class="pc-amount"><sup>$</sup><span class="price-val" data-monthly="0" data-annual="0">0</span></div>
+          <div class="pc-period">per month · free forever</div>
+        </div>
+        <div class="pc-desc">Everything you need to run your first compliance check. No credit card required.</div>
+        <hr class="pc-divider">
+        <div class="pc-features">
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>3 audits</strong> per month</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Up to <strong>10 pages</strong> per document</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>GDPR + CCPA</strong> coverage</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">PDF export</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>1 user</strong></div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">❌</div><div class="pc-feat-text" style="opacity:0.35;">Continuous monitoring</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">❌</div><div class="pc-feat-text" style="opacity:0.35;">Team collaboration</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">❌</div><div class="pc-feat-text" style="opacity:0.35;">API access</div></div>
+        </div>
+        <div class="pc-cta"><button class="btn-ghost" style="width:100%;padding:12px;" onclick="go('auth')">Get Started Free</button></div>
+      </div>
+
+      <!-- PROFESSIONAL -->
+      <div class="pricing-card popular" style="animation-delay:0.1s;">
+        <div class="popular-badge">MOST POPULAR</div>
+        <div class="pc-plan">Professional</div>
+        <div style="font-family:'DM Serif Display',serif;font-size:17px;color:rgba(255,255,255,0.5);">For compliance teams</div>
+        <div class="pc-price">
+          <div class="pc-amount"><sup>$</sup><span class="price-val" data-monthly="149" data-annual="104">149</span></div>
+          <div class="pc-period">per month · billed <span class="bill-period">monthly</span></div>
+        </div>
+        <div class="pc-desc">Full regulation coverage, team collaboration, and continuous monitoring. The compliance stack for serious teams.</div>
+        <hr class="pc-divider">
+        <div class="pc-features">
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>Unlimited</strong> audits</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Up to <strong>200 pages</strong> per document</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>All 8+ frameworks</strong> — GDPR, CCPA, HIPAA, ISO 27001, SOC 2, PECR, PDPA, PCI-DSS</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>Continuous monitoring</strong> — weekly re-scans</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>Up to 10 users</strong></div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Team collaboration & escalation</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Full audit trail & history</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Priority support</div></div>
+        </div>
+        <div class="pc-cta"><button class="btn-accent" style="width:100%;padding:12px;" onclick="go('auth')">Start 14-Day Trial →</button></div>
+      </div>
+
+      <!-- ENTERPRISE -->
+      <div class="pricing-card" style="animation-delay:0.15s;">
+        <div class="pc-plan">Enterprise</div>
+        <div style="font-family:'DM Serif Display',serif;font-size:17px;color:rgba(255,255,255,0.5);">For large organisations</div>
+        <div class="pc-price">
+          <div class="pc-amount" style="font-size:36px;letter-spacing:-1px;">Custom</div>
+          <div class="pc-period">tailored to your scale</div>
+        </div>
+        <div class="pc-desc">Dedicated infrastructure, custom SLAs, and white-glove onboarding for teams that need compliance at enterprise scale.</div>
+        <hr class="pc-divider">
+        <div class="pc-features">
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Everything in Professional</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>Unlimited</strong> users & documents</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text"><strong>Custom regulation</strong> models</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Dedicated ClauseIQ instance</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">REST API + Webhooks</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">SAML / SSO + SCIM</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">Custom SLA + dedicated CSM</div></div>
+          <div class="pc-feat"><div class="pc-feat-icon">✅</div><div class="pc-feat-text">On-premise deployment option</div></div>
+        </div>
+        <div class="pc-cta"><button class="btn-ghost" style="width:100%;padding:12px;" onclick="showToast('📧 Sales team notified — we will reach out shortly','success')">Contact Sales</button></div>
+      </div>
+    </div>
+
+    <!-- COMPARE TABLE -->
+    <div class="mkt-section">
+      <div class="mkt-eyebrow">Compare Plans</div>
+      <h2 class="mkt-h2">Full feature comparison.</h2>
+      <table class="compare-table" style="margin-top:24px;">
+        <thead><tr>
+          <th>Feature</th>
+          <th>Starter</th>
+          <th class="ct-plan">Professional</th>
+          <th>Enterprise</th>
+        </tr></thead>
+        <tbody>
+          <tr><td>Monthly Audits</td><td class="ct-partial">3 / mo</td><td class="ct-yes">Unlimited</td><td class="ct-yes">Unlimited</td></tr>
+          <tr><td>Document size</td><td class="ct-partial">10 pages</td><td class="ct-partial">200 pages</td><td class="ct-yes">Unlimited</td></tr>
+          <tr><td>GDPR + CCPA</td><td class="ct-yes">✓</td><td class="ct-yes">✓</td><td class="ct-yes">✓</td></tr>
+          <tr><td>All 8+ Frameworks</td><td class="ct-no">✕</td><td class="ct-yes">✓</td><td class="ct-yes">✓</td></tr>
+          <tr><td>Custom Regulation Models</td><td class="ct-no">✕</td><td class="ct-no">✕</td><td class="ct-yes">✓</td></tr>
+          <tr><td>Continuous Monitoring</td><td class="ct-no">✕</td><td class="ct-yes">Weekly</td><td class="ct-yes">Custom</td></tr>
+          <tr><td>Team Users</td><td class="ct-partial">1</td><td class="ct-partial">10</td><td class="ct-yes">Unlimited</td></tr>
+          <tr><td>PDF Export</td><td class="ct-yes">✓</td><td class="ct-yes">✓</td><td class="ct-yes">✓</td></tr>
+          <tr><td>Audit Trail</td><td class="ct-no">✕</td><td class="ct-yes">✓</td><td class="ct-yes">✓</td></tr>
+          <tr><td>REST API</td><td class="ct-no">✕</td><td class="ct-no">✕</td><td class="ct-yes">✓</td></tr>
+          <tr><td>SSO / SAML</td><td class="ct-no">✕</td><td class="ct-no">✕</td><td class="ct-yes">✓</td></tr>
+          <tr><td>Dedicated Instance</td><td class="ct-no">✕</td><td class="ct-no">✕</td><td class="ct-yes">✓</td></tr>
+          <tr><td>SLA</td><td class="ct-no">✕</td><td class="ct-partial">99.5%</td><td class="ct-yes">99.99%</td></tr>
+          <tr><td>Support</td><td class="ct-partial">Community</td><td class="ct-partial">Priority email</td><td class="ct-yes">Dedicated CSM</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- FAQ -->
+    <div class="pricing-faq">
+      <div class="mkt-eyebrow">FAQ</div>
+      <h2 class="mkt-h2">Common questions.</h2>
+      <div style="margin-top:28px;">
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>What counts as an "audit"?</span><span class="faq-icon">+</span></div><div class="faq-a">One audit = one full compliance check of a single document against your selected frameworks. Re-running the same document is a new audit. Continuous monitoring re-scans do not count against your monthly limit.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>Can I change plans at any time?</span><span class="faq-icon">+</span></div><div class="faq-a">Yes. You can upgrade or downgrade at any time. Upgrades take effect immediately. Downgrades apply at the end of your current billing period. We pro-rate everything fairly.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>Is my data used to train your AI models?</span><span class="faq-icon">+</span></div><div class="faq-a">Never. Your uploaded policy documents are encrypted at rest and in transit, processed only for your audit, and never used for model training. Enterprise customers can enable on-premise deployment for complete data sovereignty.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>Do you offer a free trial of Professional?</span><span class="faq-icon">+</span></div><div class="faq-a">Yes — all new accounts get a 14-day free trial of the Professional plan with no credit card required. At the end of 14 days, you'll move to the Starter plan unless you upgrade.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>What regulations are included in Starter?</span><span class="faq-icon">+</span></div><div class="faq-a">Starter includes GDPR and CCPA — the two most common frameworks for most SMEs. Professional unlocks all 8+ frameworks including HIPAA, ISO 27001, SOC 2, PECR, PDPA, and PCI-DSS.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>Can ClauseIQ handle non-English policy documents?</span><span class="faq-icon">+</span></div><div class="faq-a">Yes. ClauseIQ supports English, French, German, Spanish, Italian, Portuguese, and Dutch. Additional languages are available on Enterprise plans. The regulation analysis always maps to the official language of the regulation.</div></div>
+      </div>
+    </div>
+
+    <div class="mkt-cta-band">
+      <h2 class="mkt-h2" style="text-align:center;margin:0 auto 14px;max-width:500px;">Start free. No credit card required.</h2>
+      <p style="text-align:center;color:var(--muted);margin-bottom:28px;font-size:14px;">Join 1,200+ compliance teams already using ClauseIQ.</p>
+      <div style="display:flex;justify-content:center;gap:12px;">
+        <button class="btn-accent" style="padding:13px 32px;font-size:15px;" onclick="go('auth')">Start Free Audit →</button>
+        <button class="btn-ghost" onclick="showToast('📧 Sales team notified','success')">Talk to Sales</button>
+      </div>
+    </div>
+    <div class="mkt-footer">
+      <div class="mkt-footer-logo">Clause<em>IQ</em></div>
+      <div class="mkt-footer-links">
+        <a onclick="go('features')">Features</a><a onclick="go('regulations')">Regulations</a>
+        <a onclick="go('pricing')">Pricing</a><a onclick="go('docs')">Docs</a>
+      </div>
+      <div style="font-size:12px;color:rgba(255,255,255,0.2);">© 2026 ClauseIQ. All rights reserved.</div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,30 @@
+{
+  "name": "clauseiq",
+  "version": "1.0.0",
+  "description": "ClauseIQ — AI-powered data policy compliance agent. Reads, flags, and reports on compliance violations across GDPR, CCPA, HIPAA, ISO 27001 and more.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . --port 3000",
+    "build": "echo 'No build step required — project is vanilla HTML/CSS/JS. Deploy the folder directly.'",
+    "lint:css": "npx stylelint 'css/**/*.css'",
+    "lint:js": "npx eslint 'js/**/*.js'"
+  },
+  "keywords": [
+    "compliance",
+    "gdpr",
+    "ccpa",
+    "hipaa",
+    "privacy",
+    "ai",
+    "policy",
+    "clauseiq"
+  ],
+  "author": "ClauseIQ",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

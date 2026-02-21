@@ -1,0 +1,36 @@
+/* ══════════════════════════════════════════════
+   ClauseIQ — main.css
+   Master CSS entry point. Import this file only.
+   All modular CSS files are imported below in
+   the correct cascade order.
+══════════════════════════════════════════════ */
+
+/* 1. Design tokens & global reset */
+@import './variables.css';
+
+/* 2. Page routing system */
+@import './router.css';
+
+/* 3. Shared UI components (nav, buttons, pills, toast) */
+@import './components.css';
+
+/* 4. App pages — workflow */
+@import './landing.css';
+@import './auth.css';
+@import './upload.css';
+@import './extract.css';
+@import './runcheck.css';
+@import './dashboard.css';
+
+/* 5. Infrastructure */
+@import './database.css';
+
+/* 6. Marketing pages */
+@import './marketing.css';
+@import './features.css';
+@import './regulations.css';
+@import './pricing.css';
+@import './docs.css';
+
+/* 7. Data sources page */
+@import './datasources.css';
